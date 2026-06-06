@@ -1,0 +1,58 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor and IDE files
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+*.local
+
+# Go build/test/cache output
+.gocache/
+*.test
+*.out
+coverage.out
+
+# Zig/cache files produced by native builds
+.zig-cache/
+zig-out/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# Project build/package output
+build/
+*.app/
+*.exe
+*.dll
+*.dylib
+*.so
+*.zip
+
+# Temporary files
+tmp/
+temp/
+*.tmp
